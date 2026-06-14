@@ -1,0 +1,4 @@
+[submodule "software/Packages/CircleApp/Sources/CLVGL/lvgl"]
+	path = software/Packages/CircleApp/Sources/CLVGL/lvgl
+	url = https://github.com/lvgl/lvgl.git
+	branch = release/v9.5
