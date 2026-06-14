@@ -1,0 +1,24 @@
+{
+  "configurations": [
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:software}/Tools/Simulator",
+      "name": "Debug Simulator (Tools/Simulator)",
+      "target": "Simulator",
+      "configuration": "debug",
+      "preLaunchTask": "swift: Build Debug Simulator (Tools/Simulator)"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:software}/Tools/Simulator",
+      "name": "Release Simulator (Tools/Simulator)",
+      "target": "Simulator",
+      "configuration": "release",
+      "preLaunchTask": "swift: Build Release Simulator (Tools/Simulator)"
+    }
+  ]
+}
