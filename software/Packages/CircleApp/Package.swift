@@ -10,6 +10,18 @@ let package = Package(
         .library(
             name: "CircleApp",
             targets: ["CircleApp"]
+        ),
+        .library(
+            name: "SwiftLV",
+            targets: ["SwiftLV"]
+        ),
+        .library(
+            name: "CLVGL",
+            targets: ["CLVGL"]
+        ),
+        .library(
+            name: "Bridging",
+            targets: ["CircleApp"]
         )
     ],
     targets: [
@@ -24,8 +36,17 @@ let package = Package(
             ]
         ),
         .target(
-            name: "CircleApp",
+            name: "SwiftLV",
             dependencies: ["CLVGL"],
+            path: "Sources/SwiftLV",
+            swiftSettings: [
+                .enableExperimentalFeature("Embedded"),
+                .unsafeFlags(["-wmo"]),
+            ]
+        ),
+        .target(
+            name: "CircleApp",
+            dependencies: ["CLVGL", "SwiftLV"],
             swiftSettings: [
                 .enableExperimentalFeature("Embedded"),
                 .unsafeFlags(["-wmo"]),

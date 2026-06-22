@@ -1,1 +1,4 @@
 **/.build
+**/build
+**/c_pp_properties.json
+.vscode/settings.json

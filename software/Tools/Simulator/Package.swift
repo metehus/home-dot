@@ -9,12 +9,22 @@ let package = Package(
         .package(path: "../../Packages/CircleApp")
     ],
     targets: [
+        .systemLibrary(
+            name: "CSDL2",
+            pkgConfig: "sdl2"
+        ),
         // Targets are the basic building blocks of a package, defining a module or a test suite.
         // Targets can depend on other targets in this package and products from dependencies.
         .executableTarget(
             name: "Simulator",
             dependencies: [
-                .product(name: "CircleApp", package: "CircleApp")
+                "CSDL2",
+                .product(name: "CircleApp", package: "CircleApp"),
+            ],
+            swiftSettings: [
+                .enableExperimentalFeature("Embedded"),
+                .enableExperimentalFeature("Extern"),
+                .unsafeFlags(["-wmo"]),
             ]
         ),
     ],

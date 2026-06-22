@@ -1,0 +1,21 @@
+dependencies:
+  espressif/idf_swift:
+    component_hash: 149ed85949152cc07de65d8247307e84d727736d9f7d77a4b4d8a3301a6edcc7
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.4'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.0.1
+  idf:
+    source:
+      type: idf
+    version: 6.0.1
+direct_dependencies:
+- espressif/idf_swift
+- idf
+manifest_hash: 5170a9d8b8f03ec48e0be603136830d1a49876833148f8deb2e40c2df8e4156b
+target: esp32p4
+version: 3.0.0
