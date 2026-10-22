@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "tmc6300")(type "KiCad")(uri "${KIPRJMOD}/TMC6300-LA-T/TMC6300-LA-T.kicad_sym")(options "")(descr ""))
+)
