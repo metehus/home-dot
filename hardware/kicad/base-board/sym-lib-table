@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Home Dot Library") (type "KiCad") (uri "${KIPRJMOD}/../Symbols Library/Library.kicad_sym") (options "") (descr ""))
+	(lib (name "TMC6300") (type "KiCad") (uri "${KIPRJMOD}/../Symbols Library/TMC6300-LA-T.kicad_sym") (options "") (descr ""))
+)
